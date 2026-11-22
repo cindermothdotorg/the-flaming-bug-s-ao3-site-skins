@@ -502,17 +502,29 @@ ul.tags {
   line-height: 190%;
 }
 
+#header {
+  font-size: 0.875em;
+  padding: 0;
+    padding-top: 0px;
+  position: relative;
+  background-image: url(https://i.pinimg.com/1200x/6c/ac/d2/6cacd29d804314aecd26560b8e0b25f9.jpg);
+  background-position-x: center;
+  background-position-y: center;
+  width: auto;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: 100%;
+  padding-top: 10%;
+}
+
 #header ul.primary {
   box-shadow: none;
-  padding-top: 30px;
-  padding-bottom: 30px;
-  background: #e49494 url(https://64.media.tumblr.com/8bc3e253e47bc2a62e318c4516059eca/e7895ea86abcc79b-57/s2048x3072/ccd3f481a772ac3f9a9ae71ae927e9488a014259.png);
-  background-attachment: fixed;
-  background-position-x: center;
+  padding-top: 10px;
+  padding-bottom: 5px;
   width: 95%;
   margin: 0px auto;
-  float: none;
   display: table;
+  float: none;
   border-radius: 25px;
 }
 
