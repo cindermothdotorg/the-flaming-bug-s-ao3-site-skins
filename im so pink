@@ -8,9 +8,18 @@
   box-shadow: none;
 }
 
-#search .button,
-#header .logo {
+#search .button {
   display: none;
+}
+
+#header h1.heading a::before {
+  content: ".....................................";
+  visibility: visible;
+  color: #0000 !important;
+  font-size: 2em;
+  background: url("https://64.media.tumblr.com/e3415b8becc3d566883184ce0b7db2eb/16b7982fda89285f-1d/s400x600/f65ed8ac33653027c41b03071077768767706f19.png") no-repeat center;
+  width: 200px;
+  height: 70px;
 }
 
 #header .heading a,
@@ -23,12 +32,6 @@
   border: none;
   box-shadow: none;
   width: 7em;
-}
-
-#header h1.heading a::before {
-  content: "◆◇•○♥︎○•◇◆";
-  visibility: visible;
-  color: black !important;
 }
 
 .splash .module h3 {
@@ -367,6 +370,19 @@ button,
   border: 1px solid #AC87A8;
   text-shadow: none;
   color: #AC87A8;
+}
+
+.actions li button,
+.actions button,
+.actions li button:hover,
+.actions button:hover,
+.actions li button:visited,
+.actions button:visited,
+.actions li button:visited:hover,
+.actions button:visited:hover {
+  color: #AC87A8;
+  background: #FAE3F3;
+  border: none !important;
 }
 
 .current,
